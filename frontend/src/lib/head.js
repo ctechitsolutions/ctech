@@ -1,6 +1,6 @@
 // Title, description, canonical and structured data for each public page.
 // Used by the prerenderer at build time and by useHead in the browser.
-export const SITE_URL = (import.meta.env.VITE_SITE_URL || 'https://www.cstechitsolutions.com').replace(/\/$/, '')
+export const SITE_URL = 'https://www.cstechitsolutions.com' // for canonical links and the sitemap
 
 export const publicPaths = (c) => [
   '/', '/services', ...c.services.map((s) => `/services/${s.slug}`), '/pricing', '/about', '/contact',

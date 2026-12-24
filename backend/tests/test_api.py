@@ -193,3 +193,19 @@ def test_summary_counts_and_recent(client, editor, admin):
     assert after["enquiries"]["New"] == before["enquiries"]["New"] + 1
     assert after["recent"][0]["name"] == "Newest"
     client.delete(f"/admin/enquiries/{after['recent'][0]['id']}", headers=admin)
+
+
+def test_keep_alive_reads_the_database_every_time(client, monkeypatch):
+    calls = []
+    real = main.store.list
+    monkeypatch.setattr(main.store, "list", lambda *a, **k: calls.append(a) or real(*a, **k))
+    for _ in range(2):
+        r = client.get("/keep-alive")
+        assert r.status_code == 200 and len(r.json()["plans"]) == 4
+    assert len(calls) == 2
+    assert client.head("/keep-alive").status_code == 200
+
+    def broken(*a, **k):
+        raise RuntimeError("down")
+    monkeypatch.setattr(main.store, "list", broken)
+    assert client.get("/keep-alive").status_code == 503

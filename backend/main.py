@@ -122,6 +122,20 @@ def health():
     return {"supabase_key_type": config.key_type(), "database": db}
 
 
+@app.api_route("/keep-alive", methods=["GET", "HEAD"])
+def keep_alive():
+    """For a cron job: wakes this server and reads real rows from the database, never the cache."""
+    try:
+        plans = store.list("plans", eq={"published": True})
+    except Exception as e:
+        log.error("Keep-alive read failed: %r", e)
+        raise HTTPException(503, "Could not read from the database.")
+    return JSONResponse(
+        {"ok": True, "plans": [{"name": p["name"], "price": p["price"]} for p in plans]},
+        headers={"Cache-Control": "no-store"},
+    )
+
+
 @app.get("/content")
 def get_content(request: Request):
     body, etag = content.get()
