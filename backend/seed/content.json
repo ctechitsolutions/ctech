@@ -1,0 +1,338 @@
+{
+  "settings": {
+    "site": {
+      "name": "CS-Tech IT Solutions",
+      "tagline": "Your career, our responsibility",
+      "logo_url": "/img/logo.webp",
+      "currency": "USD",
+      "announcement": "",
+      "announcement_link": ""
+    },
+    "hero": {
+      "title": "Unlock Your Potential with CS-Tech IT Solutions",
+      "subtitle": "Comprehensive career services to help you succeed and thrive in your professional life.",
+      "cta_label": "Book a free consultation",
+      "image_url": "/img/hero.webp",
+      "image_alt": "Two colleagues high-fiving over a laptop"
+    },
+    "about": {
+      "eyebrow": "Who we are",
+      "title": "Dedicated to your success",
+      "body": "At CS-Tech IT Solutions, we are passionate about empowering students and professionals to achieve their career aspirations. Our personalized services are designed to enhance job search effectiveness and career development. We support our clients at every stage of their career journey, ensuring they have the tools and guidance needed to succeed.\n\nFrom crafting standout resumes to acing job interviews, we are committed to helping you reach your full potential. Our team of experienced professionals works closely with you to understand your unique strengths and career goals, offering expert advice and practical solutions to navigate the job market with confidence.\n\nWe understand the complexities of the job market and the unique challenges faced by students and professionals. Our goal is to provide tailored solutions that empower our clients to succeed in their career endeavors.",
+      "image_url": "/img/about.webp",
+      "image_alt": "Three people laughing together around laptops at a table"
+    },
+    "headings": {
+      "services_title": "Transforming careers with expert guidance",
+      "services_intro": "Six services that cover the whole search, from the first draft of your resume to the final interview.",
+      "pricing_title": "Pick the support you need",
+      "pricing_intro": "Choose how long you want help and how many assistants work on your search.",
+      "products_title": "Products",
+      "products_intro": "",
+      "values_title": "Our values",
+      "values_intro": "Our commitment to excellence is reflected in our core values.",
+      "faq_title": "Frequently asked questions",
+      "team_title": "Our hard-working team",
+      "contact_title": "Let's talk about your next role",
+      "contact_intro": "Tell us where you are in your search and our team will reach out.",
+      "resume_title": "Same person. Better resume.",
+      "resume_intro": "Drag the handle to compare. The experience stays the same: what changes is how clearly a recruiter, or an ATS, can read it.",
+      "steps_title": "How we work with you",
+      "steps_intro": "",
+      "practice_title": "Try a real interview question",
+      "practice_intro": "Answer out loud before you look at the tip. Two minutes is a good target.",
+      "band_title": "Your career, our responsibility",
+      "band_image_url": "/img/band.webp"
+    },
+    "contact": {
+      "phones": [
+        "+1 (214) 491-5385",
+        "+1 (901) 659-3499"
+      ],
+      "email": "info@cstechitsolutions.com",
+      "hours": [
+        "Monday - Friday",
+        "9:00 AM - 5:00 PM"
+      ],
+      "locations": [
+        {
+          "label": "United States",
+          "address": "Memphis, Tennessee 38111, USA"
+        },
+        {
+          "label": "India",
+          "address": "Vizag, Andhra Pradesh, India"
+        }
+      ],
+      "success_message": "Your message has been sent. Our team will reach out to you shortly. Thank you!"
+    },
+    "seo": {
+      "title": "CS-Tech IT Solutions | Resume, job application and interview support",
+      "description": "Career services for students and professionals: ATS-optimized resumes, LinkedIn optimization, job applications, interview preparation and career advice."
+    }
+  },
+  "services": [
+    {
+      "slug": "resume-preparation",
+      "title": "Resume Preparation",
+      "icon": "file-text",
+      "summary": "Professional, ATS-optimized resumes designed to highlight your strengths and make a strong impression on employers.",
+      "description": "Our resume preparation services are designed to highlight your unique skills and experiences effectively. We create ATS-optimized resumes that increase your chances of getting noticed by employers.\n\nWhether you're entering a new field or aiming for career advancement, our professional resumes are crafted to make a strong impression in today's competitive job market.",
+      "image_url": "/img/svc-resume.webp",
+      "highlights": [
+        "ATS-optimized format",
+        "Written around your strengths",
+        "For new fields or career advancement"
+      ]
+    },
+    {
+      "slug": "linkedin-optimization",
+      "title": "LinkedIn Optimization",
+      "icon": "user-check",
+      "summary": "Maximize your LinkedIn profile's potential with expert tips and strategies to increase visibility and attract opportunities.",
+      "description": "LinkedIn optimization at CS-Tech IT Solutions focuses on enhancing your profile to maximize visibility and networking opportunities. We optimize your profile content, ensure keyword relevance, and provide strategies for increasing engagement with industry professionals.\n\nA well-optimized LinkedIn profile can significantly boost your online presence and open doors to new career opportunities.",
+      "image_url": "/img/svc-linkedin.webp",
+      "highlights": [
+        "Profile content rewritten",
+        "Keywords recruiters search for",
+        "Strategies to increase engagement"
+      ]
+    },
+    {
+      "slug": "job-applications",
+      "title": "Job Applications",
+      "icon": "send",
+      "summary": "Navigate the job application process with ease. From finding suitable roles to submitting polished applications, we've got you covered.",
+      "description": "Our job application assistance involves helping you identify suitable job opportunities aligned with your skills and career aspirations. We provide guidance on tailoring your application materials, including resumes and cover letters, to match job requirements.\n\nBy streamlining the application process, we aim to enhance your chances of securing interviews and ultimately landing your desired job.",
+      "image_url": "/img/svc-applications.webp",
+      "highlights": [
+        "Roles matched to your skills",
+        "Resume and cover letter tailored",
+        "Polished applications submitted"
+      ]
+    },
+    {
+      "slug": "interview-preparation",
+      "title": "Interview Preparation",
+      "icon": "messages",
+      "summary": "Personalized coaching and practice sessions to help you excel in interviews, boosting your confidence and performance.",
+      "description": "Our interview preparation services are designed to boost your confidence and performance during job interviews. We offer mock interview sessions where you can practice answering common interview questions and receive constructive feedback from experienced coaches.\n\nOur goal is to equip you with the skills and preparation needed to impress employers and ace your interviews.",
+      "image_url": "/img/svc-interview.webp",
+      "highlights": [
+        "Mock interview sessions",
+        "Common questions practiced",
+        "Constructive coach feedback"
+      ]
+    },
+    {
+      "slug": "career-advisor",
+      "title": "Career Advisor",
+      "icon": "compass",
+      "summary": "Personalized guidance and support throughout your job search and career development journey, ensuring you achieve your career goals.",
+      "image_url": "/img/svc-advisor.webp",
+      "highlights": [
+        "One-on-one guidance",
+        "Support throughout your search",
+        "Focused on your career goals"
+      ]
+    },
+    {
+      "slug": "soft-skills-training",
+      "title": "Soft Skills Training",
+      "icon": "users",
+      "summary": "Training in essential interpersonal skills like communication, teamwork, and problem-solving to enhance your workplace effectiveness.",
+      "image_url": "/img/svc-softskills.webp",
+      "highlights": [
+        "Communication",
+        "Teamwork",
+        "Problem-solving"
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "slug": "basic-plan-1",
+      "name": "Basic Plan 1",
+      "price": 249,
+      "compare_at_price": 349,
+      "price_unit": "mo",
+      "months": 1,
+      "assistants": 1,
+      "featured": false,
+      "features": [
+        "1 month of job applications",
+        "1 assistant assigned",
+        "Highly skilled recruiters",
+        "Customer support",
+        "Quality job applications",
+        "Daily updates"
+      ]
+    },
+    {
+      "slug": "basic-plan-2",
+      "name": "Basic Plan 2",
+      "price": 299,
+      "compare_at_price": 399,
+      "price_unit": "mo",
+      "months": 1,
+      "assistants": 2,
+      "featured": true,
+      "features": [
+        "1 month of job applications",
+        "2 assistants assigned",
+        "Highly skilled recruiters",
+        "Customer support",
+        "Quality job applications",
+        "ATS resume",
+        "One-on-one meetings"
+      ]
+    },
+    {
+      "slug": "standard-plan-1",
+      "name": "Standard Plan 1",
+      "price": 349,
+      "compare_at_price": 549,
+      "price_unit": "mo",
+      "months": 2,
+      "assistants": 1,
+      "featured": false,
+      "features": [
+        "2 months of job applications",
+        "1 assistant assigned",
+        "Highly skilled recruiters",
+        "Customer support",
+        "Quality job applications",
+        "ATS resume",
+        "Job portals optimization",
+        "One-on-one meetings",
+        "Daily meetings with students and recruiters"
+      ]
+    },
+    {
+      "slug": "standard-plan-2",
+      "name": "Standard Plan 2",
+      "price": 449,
+      "compare_at_price": 749,
+      "price_unit": "mo",
+      "months": 2,
+      "assistants": 2,
+      "featured": true,
+      "features": [
+        "2 months of job applications",
+        "2 assistants assigned",
+        "Highly skilled recruiters",
+        "Customer support",
+        "Quality job applications",
+        "ATS resume",
+        "Job portals optimization",
+        "Interview preparation (behavioural)",
+        "Small group sessions",
+        "One-on-one meetings",
+        "Daily updates from students and recruiters",
+        "Mock interviews"
+      ]
+    }
+  ],
+  "products": [],
+  "faqs": [
+    {
+      "question": "What makes CS-Tech IT Solutions different from other career service providers?",
+      "answer": "At CS-Tech IT Solutions, we differentiate ourselves through our personalized approach and commitment to your success. We tailor our services to meet your specific career goals, providing comprehensive support from resume preparation to interview coaching and networking strategies. Our dedicated career advisors ensure that you receive individualized guidance every step of the way."
+    },
+    {
+      "question": "How can resume preparation services from CS-Tech IT Solutions benefit me?",
+      "answer": "Our resume preparation services are designed to highlight your unique skills and experiences effectively. We create ATS-optimized resumes that increase your chances of getting noticed by employers. Whether you're entering a new field or aiming for career advancement, our professional resumes are crafted to make a strong impression in today's competitive job market."
+    },
+    {
+      "question": "What is included in LinkedIn optimization at CS-Tech IT Solutions?",
+      "answer": "LinkedIn optimization at CS-Tech IT Solutions focuses on enhancing your profile to maximize visibility and networking opportunities. We optimize your profile content, ensure keyword relevance, and provide strategies for increasing engagement with industry professionals. A well-optimized LinkedIn profile can significantly boost your online presence and open doors to new career opportunities."
+    },
+    {
+      "question": "How does CS-Tech IT Solutions assist with job applications?",
+      "answer": "Our job application assistance involves helping you identify suitable job opportunities aligned with your skills and career aspirations. We provide guidance on tailoring your application materials, including resumes and cover letters, to match job requirements. By streamlining the application process, we aim to enhance your chances of securing interviews and ultimately landing your desired job."
+    },
+    {
+      "question": "What can I expect from CS-Tech IT Solutions's interview preparation services?",
+      "answer": "Our interview preparation services are designed to boost your confidence and performance during job interviews. We offer mock interview sessions where you can practice answering common interview questions and receive constructive feedback from experienced coaches. Our goal is to equip you with the skills and preparation needed to impress employers and ace your interviews."
+    }
+  ],
+  "company_values": [
+    {
+      "title": "Client-Centered Approach",
+      "image_url": "",
+      "body": "We place our clients' needs and goals at the forefront of everything we do. Our personalized approach ensures that each client receives tailored support and solutions designed to help them achieve their career aspirations. We believe that your success is our success, and we are dedicated to guiding you every step of the way."
+    },
+    {
+      "title": "Integrity and Transparency",
+      "image_url": "",
+      "body": "We build trust through honesty and openness, ensuring that our clients always receive clear and ethical guidance. Our commitment to integrity means that we communicate transparently, providing honest feedback and reliable advice to help you make informed career decisions."
+    },
+    {
+      "title": "Continuous Improvement",
+      "image_url": "",
+      "body": "Excellence is a journey, and we are committed to continuous improvement. We stay current with industry trends and best practices, constantly enhancing our services to better meet our clients' evolving needs. By adopting the latest strategies in career development, we ensure that our clients are always ahead of the curve."
+    }
+  ],
+  "team_members": [
+    {
+      "name": "Chaitanya",
+      "role": "CEO"
+    },
+    {
+      "name": "Bindu",
+      "role": "Co-Founder"
+    },
+    {
+      "name": "Prasanth",
+      "role": "Team Lead"
+    },
+    {
+      "name": "RaviTeja",
+      "role": "Business Analyst"
+    }
+  ],
+  "steps": [
+    {
+      "title": "Free consultation",
+      "body": "Tell us about your background, your goals and the roles you want. We suggest the services or plan that fit."
+    },
+    {
+      "title": "Resume and profile",
+      "body": "We prepare an ATS-optimized resume and tune your LinkedIn profile so both tell the same clear story."
+    },
+    {
+      "title": "Applications",
+      "body": "Your assigned assistants find suitable roles and submit quality applications, and you hear how it is going."
+    },
+    {
+      "title": "Interview practice",
+      "body": "Mock interviews and coach feedback get you ready to walk in confident."
+    }
+  ],
+  "interview_questions": [
+    {
+      "question": "Tell me about yourself.",
+      "tip": "Go present, past, future. What you do now, one or two things that led you here, and why this role is next. Leave out your life story and keep it under two minutes."
+    },
+    {
+      "question": "Tell me about a time you solved a difficult problem.",
+      "tip": "Use STAR: Situation, Task, Action, Result. Spend most of your time on the action you took yourself, and finish with a result you can measure."
+    },
+    {
+      "question": "Why do you want to work here?",
+      "tip": "Name one specific thing about the company, then connect it to something you have done or want to do. If your answer would fit any company, it needs more research."
+    },
+    {
+      "question": "What is your greatest weakness?",
+      "tip": "Pick something real that is not central to the job. Then explain what you are doing about it and what has improved."
+    },
+    {
+      "question": "Tell me about a disagreement with a teammate.",
+      "tip": "Stay fair to the other person. Show that you listened, describe how you found common ground, and say what you would do again."
+    },
+    {
+      "question": "Do you have any questions for us?",
+      "tip": "Always say yes. Try: \"What would success look like in the first 90 days?\" or \"What is the team working on right now?\""
+    }
+  ]
+}

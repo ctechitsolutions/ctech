@@ -1,0 +1,85 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/instrument-sans';
+
+@theme {
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+  --font-display: 'Bricolage Grotesque Variable', 'Instrument Sans Variable', sans-serif;
+  --color-ink: #071630;
+  --color-night: #050e20;
+  --color-panel: #0d2147;
+  --color-haze: #b4c7e2;
+  --color-body: #40546e;
+  --color-line: #d5e0ed;
+  --color-mist: #eef5fc;
+  --color-brand: #1b62f0;
+  --color-brand-dark: #1450c8;
+  --color-sky: #4ab4ff;
+  --color-sun: #ffc845;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  body { @apply bg-white font-sans text-body antialiased; }
+  h1, h2, h3 { @apply font-display text-ink text-balance; }
+  button, summary, select { cursor: pointer; }
+  :focus-visible { outline: 3px solid var(--color-sky); outline-offset: 2px; }
+  summary { list-style: none; }
+  summary::-webkit-details-marker { display: none; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, ::before, ::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  }
+}
+
+@layer components {
+  .wrap { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .section { @apply py-16 sm:py-20 lg:py-28; }
+  .h2 { @apply text-3xl font-bold leading-[1.1] tracking-tight sm:text-4xl lg:text-5xl; }
+  .btn { @apply inline-flex min-h-12 items-center justify-center gap-2 rounded-xl px-5 py-3 text-center font-semibold transition-colors disabled:opacity-60; }
+  .btn-primary { @apply bg-brand text-white hover:bg-brand-dark; }
+  .btn-quiet { @apply border border-line bg-white text-ink hover:border-brand hover:text-brand; }
+  .btn-sun { @apply bg-sun text-ink hover:bg-[#ffd772]; }
+  .field { @apply block min-h-12 w-full rounded-xl border border-[#8ea3bc] bg-white px-4 py-3 text-base text-ink placeholder:text-[#6b7f98] focus:border-brand focus:outline-3 focus:outline-sky/40; }
+  .label { @apply mb-1.5 block text-sm font-semibold text-ink; }
+  .btn-ghost { @apply border border-white/30 text-white hover:border-white hover:bg-white/10; }
+  .dark-area { @apply bg-night text-haze; }
+  .dark-area :is(h1, h2, h3) { @apply text-white; }
+  .lift { @apply transition-[translate,box-shadow,border-color] duration-300 hover:-translate-y-1.5; }
+  .hex { clip-path: polygon(50% 0, 100% 25%, 100% 75%, 50% 100%, 0 75%, 0 25%); }
+}
+
+/* Scroll reveals run in CSS, so content is never hidden where they are unsupported. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .reveal { animation: reveal linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    .zoom { animation: zoom linear both; animation-timeline: view(); }
+    .fill { animation: fill linear both; animation-timeline: view(); animation-range: entry 60% cover 55%; }
+  }
+}
+@keyframes reveal { from { opacity: 0; translate: 0 3rem; } }
+@keyframes zoom { from { scale: 1.18; } to { scale: 1; } }
+@keyframes fill { from { scale: 0 1; } }
+
+/* Loops inside the service pictures. They run only while their panel is active. */
+.loop * { animation-play-state: paused; }
+.loop[data-on='true'] * { animation-play-state: running; }
+.scan { animation: scan 3.2s ease-in-out infinite alternate; }
+.pop { animation: pop 4.8s ease-out infinite both; }
+.bar { animation: bar 0.9s ease-in-out infinite alternate; transform-origin: center; }
+@keyframes scan { from { top: 4%; } to { top: 92%; } }
+@keyframes pop { 0% { opacity: 0; scale: 0.85; } 10%, 90% { opacity: 1; scale: 1; } 100% { opacity: 0; } }
+@keyframes bar { from { scale: 1 0.25; } to { scale: 1 1; } }
+@media (prefers-reduced-motion: reduce) { .scan, .pop, .bar { animation: none; } }
+
+/* Admin side panel */
+@media (prefers-reduced-motion: no-preference) {
+  .slide[open] { animation: slide 0.25s cubic-bezier(0.2, 0.8, 0.2, 1); }
+}
+@keyframes slide { from { translate: 6rem 0; opacity: 0; } }
+
+/* Reading progress under the header */
+@supports (animation-timeline: scroll()) {
+  .scroll-line { animation: line linear both; animation-timeline: scroll(root); }
+}
+@keyframes line { from { scale: 0 1; } to { scale: 1 1; } }
